@@ -3,8 +3,6 @@ Learn Programming language RUST
 
 ## 🦀 Rust o'rganish mundarijasi
 
-> Mavzuni o'rganib bo'lgach `[ ]` ni `[x]` ga o'zgartiring.
-> Bosqichlar ketma-ket tuzilgan: har biri oldingisiga tayanadi.
 
 ---
 
