@@ -80,3 +80,8 @@ desktop.ini
 # Linux
 .directory
 .Trash-*
+
+
+# Added by cargo
+
+/target
